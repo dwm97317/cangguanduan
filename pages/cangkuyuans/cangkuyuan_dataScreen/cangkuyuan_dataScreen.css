@@ -1,0 +1,374 @@
+page {
+	background-color: #F4F8FB;
+}
+
+.indexs {
+	padding-bottom: 50rpx;
+}
+
+.select-box {
+	padding: 26rpx;
+	background-color: #fff;
+	border-radius: 12rpx;
+}
+
+.flex-center {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.select {
+	height: 84rpx;
+	background-color: #F4F5FC;
+	border-radius: 12rpx;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	color: #333333;
+	font-size: 32rpx;
+	font-family: PingFangSC-Regular, PingFang SC;
+	padding: 0 26rpx;
+}
+
+.img1 {
+	width: 38rpx;
+	height: 38rpx;
+	margin-right: 24rpx;
+}
+
+.img2 {
+	width: 24rpx;
+	height: 14rpx;
+}
+
+.index_banner image {
+	height: 100% !important;
+}
+
+.all-packages {
+	padding: 22rpx 30rpx 28rpx;
+	background-color: #fff;
+	margin-top: 20rpx;
+	border-radius: 12rpx;
+}
+
+.icon-title {
+	justify-content: flex-start;
+}
+
+
+.icon-title image {
+	width: 44rpx;
+	height: 44rpx;
+	margin-right: 18rpx;
+}
+
+.icon-title text {
+	color: #333333;
+	font-size: 32rpx;
+	font-weight: 600;
+}
+
+.all-packages-container {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+	margin-top: 2rpx;
+}
+
+.all-packages-item {
+	width: 306rpx;
+	display: flex;
+	border: 1px solid #E9E8E8;
+	border-radius: 4px;
+	padding: 26rpx 0 26rpx 24rpx;
+	box-sizing: border-box;
+	margin-top: 24rpx;
+}
+
+.all-packages-item image {
+	width: 88rpx;
+	height: 88rpx;
+	margin-right: 22rpx;
+
+}
+
+.all-packages-item-info {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+}
+
+.all-packages-item .all-packages-item-num {
+	color: #333333;
+	font-weight: 600;
+	font-size: 32rpx;
+	line-height: 44rpx;
+}
+
+.all-packages-item .all-packages-item-content {
+	font-size: 24rpx;
+	font-family: PingFangSC-Regular, PingFang SC;
+	color: #666666;
+	line-height: 34rpx;
+}
+
+.consolidation-order {
+	padding: 22rpx 30rpx 28rpx;
+	background-color: #fff;
+	margin-top: 20rpx;
+	border-radius: 12rpx;
+}
+
+.consolidation-order-charts {
+	width: 195rpx;
+	height: 195rpx;
+}
+
+.consolidation-order-container {
+	margin-top: 30rpx;
+	display: flex;
+}
+
+.consolidation-order-container .order-item {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	color: #666666;
+	font-size: 28rpx;
+}
+
+.consolidation-order-container .order-item text {
+	color: #333333 !important;
+}
+
+.consolidation-order-container .order-info {
+	color: #333333;
+	font-size: 28rpx;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	padding: 4rpx 30rpx 4rpx 30rpx;
+	margin-left: 50rpx;
+	position: relative;
+	flex: 1;
+}
+
+.consolidation-order-container .order-info::after {
+	content: ' ';
+	width: 0px;
+	height: 140rpx;
+	border: 3rpx dashed #C0C2C3;
+	position: absolute;
+	top: 50%;
+	transform: translateY(-50%);
+	left: 0;
+}
+
+.consolidation-order-container .color-box {
+	width: 24rpx;
+	height: 22rpx;
+	background: #3BA1FF;
+	border-radius: 2rpx;
+	margin-right: 20rpx;
+}
+
+.consolidation-order-container .color1 {
+	background: #3BA1FF;
+}
+
+.consolidation-order-container .color2 {
+	background: #FBD537;
+}
+
+.consolidation-order-container .color3 {
+	background: #F4657A;
+}
+
+.user-growth {
+	padding: 22rpx 30rpx 28rpx;
+	background-color: #fff;
+	margin-top: 20rpx;
+	border-radius: 12rpx;
+}
+
+.user-growth .user-info {
+	margin-top: 30rpx;
+	display: flex;
+	justify-content: space-between;
+
+}
+
+.user-growth .user-info .user-info-item {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	background-color: #FDF4E8;
+	height: 93rpx;
+	width: 308rpx;
+	border-radius: 8rpx;
+	box-sizing: border-box;
+	padding: 0 16rpx 0 14rpx;
+	color: #F2AA2D;
+	font-weight: 600;
+	font-size: 28rpx;
+}
+
+.user-growth .user-info .user-info-item:nth-child(2) {
+	background-color: #EEF6FE;
+	color: #5FB2F3;
+}
+
+.user-growth .user-info .user-info-item .user-num {
+	display: flex;
+	align-items: center;
+	color: #333333;
+	font-weight: 400;
+	font-size: 24rpx;
+}
+
+.user-growth .user-info .user-info-item image {
+	width: 48rpx;
+	height: 48rpx;
+	margin-right: 20rpx;
+}
+
+.user-growth-title {
+	font-size: 24rpx;
+	color: #333333;
+	line-height: 34rpx;
+	margin-top: 28rpx;
+}
+
+.package-growth {
+	padding: 22rpx 30rpx 28rpx;
+	background-color: #fff;
+	margin-top: 20rpx;
+	border-radius: 12rpx;
+}
+
+.consolidation-order-transaction {
+	padding: 22rpx 30rpx 28rpx;
+	background-color: #fff;
+	margin-top: 20rpx;
+	border-radius: 12rpx;
+}
+
+.ranking {
+	padding: 22rpx 30rpx 28rpx;
+	background-color: #fff;
+	margin-top: 20rpx;
+	border-radius: 12rpx;
+}
+
+.ranking .table-title {
+	background-color: #F7F7F7;
+	padding: 22rpx 20rpx;
+	font-size: 24rpx;
+	color: #333333;
+	display: flex;
+	align-items: center;
+	margin-top: 34rpx;
+	margin-bottom: 4rpx;
+}
+
+.table-title view:nth-child(1) {
+	width: 120rpx;
+}
+
+.table-title view:nth-child(2) {
+	width: 216rpx;
+}
+
+.table-title view:nth-child(3) {
+	flex: 1;
+}
+
+.ranking .table-item {
+	padding: 14rpx 20rpx;
+	font-size: 24rpx;
+	color: #333333;
+	display: flex;
+	align-items: center;
+}
+
+.ranking .table-item .serial-number {
+	width: 52rpx !important;
+	height: 52rpx !important;
+	background-size: 100% 100%;
+	background-repeat: no-repeat;
+	color: #40A9FF;
+	font-size: 20rpx;
+	font-weight: 500;
+}
+
+.ranking .table-item view:nth-child(1) {
+	width: 120rpx;
+	flex-shrink: 0;
+}
+
+.ranking .table-item view:nth-child(2) {
+	width: 216rpx;
+	flex-shrink: 0;
+}
+
+.ranking .table-item view:nth-child(3) {
+	width: 180rpx;
+	height: 16rpx;
+	background: #EFF3F9;
+	border-radius: 8rpx;
+	margin-right: 40rpx;
+	flex-shrink: 0;
+	overflow: hidden;
+}
+
+.ranking  .schedule {
+	height: 100%;
+	background-color: #1E84FF;
+	border-radius: 8rpx;
+}
+.index_h_cont3 {
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+.index_wenben_img {
+    width: 20rpx;
+    padding-left: 32rpx;
+    z-index: 1000;
+    padding-right: 40rpx;
+}
+.index_wenben {
+    width: 63%;
+    text-align: center;
+    position: absolute;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    margin-left: 45px;
+}
+.header {
+    position: fixed;
+    font-stretch: normal;
+    line-height: 50px;
+    width: 100%;
+    text-align: center;
+    letter-spacing: 1rpx;
+    font-weight: 500;
+    z-index: 999;
+    font-size: 36rpx;
+    font-family: PingFang SC;
+    box-sizing: border-box;
+}
+.header_height {
+    position: absolute;
+    width: 100%;
+}
+.index_wenben_img image {
+    width: 20rpx;
+    height: 32rpx;
+}
+.coloe_title {
+    color: transparent;
+}

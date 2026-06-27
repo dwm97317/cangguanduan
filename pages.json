@@ -1,0 +1,457 @@
+{
+	"pages": [ //pages数组中第一项表示应用启动页，参考：https://uniapp.dcloud.io/collocation/pages
+		{
+			"path": "pages/login/login",
+			"style": {
+				"navigationStyle": "custom"
+			}
+		}
+        ,{
+            "path" : "pages/cangkuyuan/cangkuyuan",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "仓管员",
+                "enablePullDownRefresh": false,
+                "navigationBarBackgroundColor":"#3375ff"
+            }
+        },{
+            "path" : "pages/cangkuyuans/packagelist/packagelist",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "包裹列表",
+                "enablePullDownRefresh": false,
+                "navigationBarBackgroundColor":"#3375ff"
+            }
+        },
+		{
+			"path": "pages/cangkuyuans/cangkuyuan_scanquery/cangkuyuan_scanquery",
+			"style": {
+				"navigationBarTitleText": "扫码查货",
+				"enablePullDownRefresh": false,
+				"navigationBarBackgroundColor":"#3375ff"
+			}
+		},
+		{
+			"path": "pages/cangkuyuans/cangkuyuan_shelfmanagement/cangkuyuan_shelfmanagement",
+			"style": {
+				"navigationBarTitleText": "货位管理",
+				"enablePullDownRefresh": false,
+				"navigationBarBackgroundColor":"#3375ff"
+			}
+		},
+		{
+		    "path" : "pages/cangkuyuans/userpackagelist/userpackagelist",
+		    "style" :                                                                                    
+		    {
+		        "navigationBarTitleText": "用户包裹",
+		        "enablePullDownRefresh": false,
+		        "navigationBarBackgroundColor":"#3375ff"
+		    }
+		},
+		{
+		    "path" : "pages/cangkuyuans/cangkuyuan_quicklyenter/cangkuyuan_quicklyenter",
+		    "style" :                                                                                    
+		    {
+		        "navigationBarTitleText": "快速入库",
+		        "enablePullDownRefresh": false,
+		        "navigationBarBackgroundColor":"#3375ff"
+		    }
+		},
+		{
+			"path": "pages/cangkuyuans/packageclaimlist/packageclaimlist",
+			"style": {
+				"navigationBarTitleText": "包裹认领",
+				"enablePullDownRefresh": false,
+				"navigationBarBackgroundColor":"#3375ff"
+			}
+		},
+		{
+		    "path" : "pages/cangkuyuans/cangkuyuan_sonorder/cangkuyuan_sonorder",
+		    "style" :                                                                                    
+		    {
+		        "navigationBarTitleText": "订单分箱",
+		        "enablePullDownRefresh": false,
+		        "navigationBarBackgroundColor":"#3375ff"
+		    }
+		},
+		{
+            "path" : "pages/shopsetting/shopsetting",
+            "style" :                                                                                    
+            {
+                "navigationBarTitleText": "仓管设置",
+                "enablePullDownRefresh": false,
+                "navigationBarBackgroundColor":"#3375ff"
+            }
+        },
+		{
+		    "path" : "pages/cangkuyuans/cangkuyuan_packagedetail/cangkuyuan_packagedetail",
+		    "style" :                                                                                    
+		    {
+		        "navigationBarTitleText": "包裹详情",
+		        "enablePullDownRefresh": false,
+		        "navigationBarBackgroundColor":"#3375ff"
+		    }
+		},
+		{
+		    "path" : "pages/cangkuyuans/userlist/userlist",
+		    "style" :                                                                                    
+		    {
+		        "navigationBarTitleText": "用户列表",
+		        "enablePullDownRefresh": false,
+		        "navigationBarBackgroundColor":"#3375ff"
+		    }
+		}
+		,{
+		    "path" : "pages/cangkuyuans/shoppackage/center",
+		    "style" :                                                                                    
+		    {
+		        "navigationBarTitleText": "仓库包裹",
+		        "enablePullDownRefresh": false,
+		        "navigationBarBackgroundColor":"#3375ff"
+		    }
+		},
+		{
+		    "path" : "pages/cangkuyuans/cangkuyuan_piliangdabao/cangkuyuan_piliangdabao",
+		    "style" :                                                                                    
+		    {
+		        "navigationBarTitleText": "批量打包",
+		        "enablePullDownRefresh": false,
+		        "navigationBarBackgroundColor":"#3375ff"
+		    }
+		},{
+		    "path" : "pages/cangkuyuans/address/dizhi/dizhi",
+		    "style" :                                                                                    
+		    {
+		        "navigationBarTitleText": "地址管理",
+		        "enablePullDownRefresh": false,
+		        "navigationBarBackgroundColor":"#3375ff"
+		    }
+		},{
+		    "path" : "pages/cangkuyuans/address/dsdizhi/dizhi",
+		    "style" :                                                                                    
+		    {
+		        "navigationBarTitleText": "自提点地址",
+		        "enablePullDownRefresh": false,
+		        "navigationBarBackgroundColor":"#3375ff"
+		    }
+		},{
+		    "path" : "pages/cangkuyuans/cangkuyuan_piliangchoose/cangkuyuan_piliangchoose",
+		    "style" :                                                                                    
+		    {
+		        "navigationBarTitleText": "批量打包",
+		        "enablePullDownRefresh": false,
+		        "navigationBarBackgroundColor":"#3375ff"
+		    }
+		},
+		{
+		    "path" : "pages/cangkuyuans/cangkuyuan_piliangchuku/cangkuyuan_piliangchuku",
+		    "style" :                                                                                    
+		    {
+		        "navigationBarTitleText": "批量出库",
+		        "enablePullDownRefresh": false,
+		        "navigationBarBackgroundColor":"#3375ff"
+		    }
+		},
+		{
+		    "path" : "pages/cangkuyuans/shangpinpinlei/shangpinpinlei",
+		    "style" :                                                                                    
+		    {
+		        "navigationBarTitleText": "物品类目",
+		        "enablePullDownRefresh": false,
+		        "navigationBarBackgroundColor":"#3375ff"
+		    }
+		},
+		{
+		    "path" : "pages/cangkuyuans/goodslist/goodslist",
+		    "style" :                                                                                    
+		    {
+		        "navigationBarTitleText": "物品库",
+		        "enablePullDownRefresh": false,
+		        "navigationBarBackgroundColor":"#3375ff"
+		    }
+		},
+		{
+			"path": "pages/cangkuyuans/checkorderdetail/checkorderdetail",
+			"style": {
+				"navigationBarTitleText": "编辑",
+				"enablePullDownRefresh": false,
+				"navigationBarBackgroundColor":"#3375ff"
+			}
+		},
+		{
+			"path": "pages/cangkuyuans/orderdetail/orderdetail",
+			"style": {
+				"navigationBarTitleText": "拍照记录",
+				"enablePullDownRefresh": false,
+				"navigationBarBackgroundColor":"#3375ff"
+			}
+		},
+		{
+			"path": "pages/cangkuyuans/cangkuyuan_qsbaoguo/cangkuyuan_qsbaoguo",
+			"style": {
+				"navigationBarTitleText": "操作",
+				"enablePullDownRefresh": false,
+				"navigationBarBackgroundColor":"#3375ff"
+			}
+		},
+		{
+			"path": "pages/cangkuyuans/cangkuyuan_allpackagelist/cangkuyuan_jianhuolist",
+			"style": {
+				"navigationBarTitleText": "打包列表",
+				"enablePullDownRefresh": true,
+				"navigationBarBackgroundColor":"#3375ff"
+			}
+		},
+		{
+			"path": "pages/cangkuyuans/cangkuyuan_fengxiang/cangkuyuan_fengxiang",
+			"style": {
+				"navigationBarTitleText": "订单封箱",
+				"enablePullDownRefresh": true,
+				"navigationBarBackgroundColor":"#3375ff"
+			}
+		},
+		{
+			"path": "pages/cangkuyuans/cangkuyuan_waitpicklist/cangkuyuan_waitpicklist",
+			"style": {
+				"navigationBarTitleText": "待取件",
+				"enablePullDownRefresh": true,
+				"navigationBarBackgroundColor":"#3375ff"
+				}
+		},
+		{
+			"path": "pages/cangkuyuans/cangkuyuan_yuyuelist/cangkuyuan_yuyuelist",
+			"style": {
+				"navigationBarTitleText": "上门取件",
+				"enablePullDownRefresh": true,
+				"navigationBarBackgroundColor":"#3375ff"
+				}
+		},
+		{
+			"path": "pages/cangkuyuans/dsdizhi/dizhi",
+			"style": {
+				"navigationBarTitleText": "地址",
+				"enablePullDownRefresh": true,
+				"navigationBarBackgroundColor":"#3375ff"
+			}
+		},
+		{
+			"path": "pages/cangkuyuans/usermarklist/usermark",
+			"style": {
+				"navigationBarTitleText": "唛头列表",
+				"enablePullDownRefresh": true,
+				"navigationBarBackgroundColor":"#3375ff"
+			}
+		},
+		{
+			"path": "pages/cangkuyuans/cangkuyuan_piliangxiajia/cangkuyuan_piliangxiajia",
+			"style": {
+				"navigationBarTitleText": "上架",
+				"enablePullDownRefresh": false,
+				"navigationBarBackgroundColor":"#3375ff"
+			}
+		},
+		{
+			"path": "pages/cangkuyuans/cangkuyuan_fenjiandan/cangkuyuan_fenjiandan",
+			"style": {
+				"navigationBarTitleText": "分拣单",
+				"enablePullDownRefresh": false,
+				"navigationBarBackgroundColor":"#3375ff"
+			}
+		},
+		{
+			"path": "pages/cangkuyuans/cangkuyuan_directsaomaruku/cangkuyuan_directsaomaruku",
+			"style": {
+				"navigationBarTitleText": "直邮扫码入库",
+				"enablePullDownRefresh": false,
+				"navigationBarBackgroundColor":"#3375ff"
+			}
+		},
+		{
+			"path": "pages/cangkuyuans/cangkuyuan_saomaruku/cangkuyuan_saomaruku",
+			"style": {
+				"navigationBarTitleText": "发货仓扫码入库",
+				"enablePullDownRefresh": false,
+				"navigationBarBackgroundColor":"#3375ff"
+			}
+		},
+		{
+			"path": "pages/cangkuyuans/cangkuyuan_haiwaisaomaruku/cangkuyuan_saomaruku",
+			"style": {
+				"navigationBarTitleText": "到达仓扫码入库",
+				"enablePullDownRefresh": false,
+				"navigationBarBackgroundColor":"#3375ff"
+			}
+		},
+		{
+			"path": "pages/cangkuyuans/cangkuyuan_editpack/cangkuyuan_editpack",
+			"style": {
+				"navigationBarTitleText": "详情",
+				"enablePullDownRefresh": false,
+				"navigationBarBackgroundColor":"#3375ff"
+			}
+		},
+		{
+			"path": "pages/cangkuyuans/cangkuyuan_chayansacn/cangkuyuan_qsbaoguo",
+			"style": {
+				"navigationBarTitleText": "扫码出库",
+				"enablePullDownRefresh": false,
+				"navigationBarBackgroundColor":"#3375ff"
+			}
+		},
+		{
+			"path": "pages/cangkuyuans/cangkuyuan_baoguoliebiao/cangkuyuan_baoguoliebiao",
+			"style": {
+				"navigationBarTitleText": "包裹列表",
+				"enablePullDownRefresh": true,
+				"navigationBarBackgroundColor":"#3375ff"
+			}
+		},
+		{
+			"path": "pages/cangkuyuans/cangkuyuan_baoguodetails/cangkuyuan_baoguodetails",
+			"style": {
+				"navigationBarTitleText": "包裹详情",
+				"enablePullDownRefresh": false,
+				"navigationBarBackgroundColor":"#3375ff"
+			}
+		},
+		{
+			"path": "pages/cangkuyuans/cangkuyuan_jianlianqd/cangkuyuan_jianlianqd",
+			"style": {
+				"navigationBarTitleText": "详情",
+				"enablePullDownRefresh": false,
+				"navigationBarBackgroundColor":"#3375ff"
+			}
+		},
+		{
+			"path": "pages/cangkuyuans/cangkuyuan_addpackage/cangkuyuan_addpackage",
+			"style": {
+				"navigationBarTitleText": "新增包裹",
+				"enablePullDownRefresh": false,
+				"navigationBarBackgroundColor":"#3375ff"
+			}
+		},
+		{
+			"path": "pages/cangkuyuans/cangkuyuan_searchpack/cangkuyuan_searchpack",
+			"style": {
+				"navigationBarTitleText": "拼邮签收",
+				"enablePullDownRefresh": false,
+				"navigationBarBackgroundColor":"#3375ff"
+			}
+		},
+		{
+			"path": "pages/cangkuyuans/cangkuyuan_directsearchpack/cangkuyuan_directsearchpack",
+			"style": {
+				"navigationBarTitleText": "直邮签收",
+				"enablePullDownRefresh": false,
+				"navigationBarBackgroundColor":"#3375ff"
+			}
+		},
+		{
+			"path": "pages/cangkuyuans/cangkuyuan_jianhuolist/cangkuyuan_jianhuolist",
+			"style": {
+				"navigationBarTitleText": "包裹列表",
+				"enablePullDownRefresh": false,
+				"navigationBarBackgroundColor":"#3375ff"
+			}
+		},
+		{
+			"path": "pages/cangkuyuans/cangkuyuan_dataScreen/cangkuyuan_dataScreen",
+			"style": {
+				"navigationBarTitleText": "数据中心",
+				"enablePullDownRefresh": false,
+				"navigationBarBackgroundColor":"#3375ff"
+			}
+		},
+		{
+			"path": "pages/cangkuyuans/enterrder/enterrder",
+			"style": {
+				"navigationBarTitleText": "快速录单",
+				"enablePullDownRefresh": false,
+				"navigationBarBackgroundColor":"#3375ff"
+			}
+		},
+		{
+			"path": "pages/shopadmin/center",
+			"style": {
+				"navigationBarTitleText": "仓管中心",
+				"enablePullDownRefresh": false,
+				"navigationBarBackgroundColor":"#3375ff"
+			}
+		},
+		{
+			"path": "pages/shopadmin/my_worker/my_worker",
+			"style": {
+				"navigationBarTitleText": "仓管中心",
+				"enablePullDownRefresh": false,
+				"navigationBarBackgroundColor":"#3375ff"
+			}
+		},
+		{
+			"path": "pages/shopadmin/my_order/my_order",
+			"style": {
+				"navigationBarTitleText": "加盟订单",
+				"enablePullDownRefresh": false,
+				"navigationBarBackgroundColor":"#3375ff"
+			}
+		},
+		{
+			"path": "pages/shopadmin/my_shop/my_shop",
+			"style": {
+				"navigationBarTitleText": "仓管中心",
+				"enablePullDownRefresh": false,
+				"navigationBarBackgroundColor":"#3375ff"
+			}
+		},
+		{
+			"path": "pages/shopadmin/my_tixianmx/my_tixianmx",
+			"style": {
+				"navigationBarTitleText": "提现",
+				"enablePullDownRefresh": false,
+				"navigationBarBackgroundColor":"#3375ff"
+			}
+		},  
+		{
+			"path": "pages/shopadmin/my_tixian/my_tixian",
+			"style": {
+				"navigationBarTitleText": "提现",
+				"enablePullDownRefresh": false,
+				"navigationBarBackgroundColor":"#3375ff"
+			}
+		},
+		{
+			"path": "pages/shopadmin/my_balancedetail/my_balancedetail",
+			"style": {
+				"navigationBarTitleText": "分成明细",
+				"enablePullDownRefresh": false,
+				"navigationBarBackgroundColor":"#3375ff"
+			}
+		},
+		{
+			"path": "pages/shopadmin/my_worker/worker_edit/worker_edit",
+			"style": {
+				"navigationBarTitleText": "编辑权限",
+				"enablePullDownRefresh": false,
+				"navigationBarBackgroundColor":"#3375ff"
+			}
+		}
+    ],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "uni-app",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8"
+	},
+
+
+	"uniIdRouter": {},
+	"condition" : { //模式配置，仅开发期间生效
+		"current": 0, //当前激活的模式(list 的索引项)
+		"list": [
+			{
+				"name": "", //模式名称
+				"path": "", //启动页面，必选
+				"query": "" //启动参数，在页面的onLoad函数里面得到
+			}
+		]
+	}
+}

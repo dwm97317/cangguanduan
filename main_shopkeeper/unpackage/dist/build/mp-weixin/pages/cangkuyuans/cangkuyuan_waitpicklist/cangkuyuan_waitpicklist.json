@@ -1,0 +1,6 @@
+{
+  "navigationBarTitleText": "待取件",
+  "enablePullDownRefresh": true,
+  "navigationBarBackgroundColor": "#3375ff",
+  "usingComponents": {}
+}

@@ -1,0 +1,18 @@
+{
+    "id": "dumenghanfeng-monitorScanCode",
+    "name": "PDA广播模式下监听扫描组件",
+    "version": "1.0.0",
+    "description": "改插件为基于uniAPP所开发的使用在PDA上面,对PDA扫描头部的监听,可以在PDA扫码后获取到对应的数据;该插件仅限于PDA扫描模式为广播模式;目前仅在安卓系统测试;使用的是重新加载组件的方式实现",
+    "keywords": [
+        "PDA,方便,快捷"
+    ],
+    "dcloudext": {
+        "category": [
+            "前端组件",
+            "通用组件"
+        ]
+    },
+    "dependencies": {
+        "vue-i18n": "^8.28.2"
+    }
+}

@@ -1,0 +1,6 @@
+{
+  "navigationBarTitleText": "唛头列表",
+  "enablePullDownRefresh": true,
+  "navigationBarBackgroundColor": "#3375ff",
+  "usingComponents": {}
+}

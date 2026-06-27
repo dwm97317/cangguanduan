@@ -1,0 +1,1664 @@
+(global["webpackJsonp"] = global["webpackJsonp"] || []).push([["pages/cangkuyuans/cangkuyuan_packagedetail/cangkuyuan_packagedetail"],{
+
+/***/ 250:
+/*!***********************************************************************************************************************************!*\
+  !*** D:/2025profile/main_shopkeeper/main.js?{"page":"pages%2Fcangkuyuans%2Fcangkuyuan_packagedetail%2Fcangkuyuan_packagedetail"} ***!
+  \***********************************************************************************************************************************/
+/*! no static exports found */
+/***/ (function(module, exports, __webpack_require__) {
+
+"use strict";
+/* WEBPACK VAR INJECTION */(function(wx, createPage) {
+
+var _interopRequireDefault = __webpack_require__(/*! @babel/runtime/helpers/interopRequireDefault */ 4);
+__webpack_require__(/*! uni-pages */ 30);
+var _vue = _interopRequireDefault(__webpack_require__(/*! vue */ 25));
+var _cangkuyuan_packagedetail = _interopRequireDefault(__webpack_require__(/*! ./pages/cangkuyuans/cangkuyuan_packagedetail/cangkuyuan_packagedetail.vue */ 251));
+// @ts-ignore
+wx.__webpack_require_UNI_MP_PLUGIN__ = __webpack_require__;
+createPage(_cangkuyuan_packagedetail.default);
+/* WEBPACK VAR INJECTION */}.call(this, __webpack_require__(/*! ./node_modules/@dcloudio/uni-mp-weixin/dist/wx.js */ 1)["default"], __webpack_require__(/*! ./node_modules/@dcloudio/uni-mp-weixin/dist/index.js */ 2)["createPage"]))
+
+/***/ }),
+
+/***/ 251:
+/*!**************************************************************************************************************!*\
+  !*** D:/2025profile/main_shopkeeper/pages/cangkuyuans/cangkuyuan_packagedetail/cangkuyuan_packagedetail.vue ***!
+  \**************************************************************************************************************/
+/*! no static exports found */
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony import */ var _cangkuyuan_packagedetail_vue_vue_type_template_id_0adfbe60___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./cangkuyuan_packagedetail.vue?vue&type=template&id=0adfbe60& */ 252);
+/* harmony import */ var _cangkuyuan_packagedetail_vue_vue_type_script_lang_js___WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./cangkuyuan_packagedetail.vue?vue&type=script&lang=js& */ 254);
+/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _cangkuyuan_packagedetail_vue_vue_type_script_lang_js___WEBPACK_IMPORTED_MODULE_1__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _cangkuyuan_packagedetail_vue_vue_type_script_lang_js___WEBPACK_IMPORTED_MODULE_1__[key]; }) }(__WEBPACK_IMPORT_KEY__));
+/* harmony import */ var _cangkuyuan_packagedetail_vue_vue_type_style_index_0_lang_css___WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./cangkuyuan_packagedetail.vue?vue&type=style&index=0&lang=css& */ 256);
+/* harmony import */ var _HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_vue_cli_plugin_uni_packages_vue_loader_lib_runtime_componentNormalizer_js__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ../../../../../HBuilderX/plugins/uniapp-cli/node_modules/@dcloudio/vue-cli-plugin-uni/packages/vue-loader/lib/runtime/componentNormalizer.js */ 37);
+
+var renderjs
+
+
+
+
+
+/* normalize component */
+
+var component = Object(_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_vue_cli_plugin_uni_packages_vue_loader_lib_runtime_componentNormalizer_js__WEBPACK_IMPORTED_MODULE_3__["default"])(
+  _cangkuyuan_packagedetail_vue_vue_type_script_lang_js___WEBPACK_IMPORTED_MODULE_1__["default"],
+  _cangkuyuan_packagedetail_vue_vue_type_template_id_0adfbe60___WEBPACK_IMPORTED_MODULE_0__["render"],
+  _cangkuyuan_packagedetail_vue_vue_type_template_id_0adfbe60___WEBPACK_IMPORTED_MODULE_0__["staticRenderFns"],
+  false,
+  null,
+  null,
+  null,
+  false,
+  _cangkuyuan_packagedetail_vue_vue_type_template_id_0adfbe60___WEBPACK_IMPORTED_MODULE_0__["components"],
+  renderjs
+)
+
+component.options.__file = "pages/cangkuyuans/cangkuyuan_packagedetail/cangkuyuan_packagedetail.vue"
+/* harmony default export */ __webpack_exports__["default"] = (component.exports);
+
+/***/ }),
+
+/***/ 252:
+/*!*********************************************************************************************************************************************!*\
+  !*** D:/2025profile/main_shopkeeper/pages/cangkuyuans/cangkuyuan_packagedetail/cangkuyuan_packagedetail.vue?vue&type=template&id=0adfbe60& ***!
+  \*********************************************************************************************************************************************/
+/*! exports provided: render, staticRenderFns, recyclableRender, components */
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony import */ var _HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_vue_cli_plugin_uni_packages_vue_loader_lib_loaders_templateLoader_js_vue_loader_options_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_vue_cli_plugin_uni_packages_webpack_preprocess_loader_index_js_ref_17_0_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_webpack_uni_mp_loader_lib_template_js_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_vue_cli_plugin_uni_packages_webpack_uni_app_loader_page_meta_js_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_vue_cli_plugin_uni_packages_vue_loader_lib_index_js_vue_loader_options_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_webpack_uni_mp_loader_lib_style_js_cangkuyuan_packagedetail_vue_vue_type_template_id_0adfbe60___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! -!../../../../../HBuilderX/plugins/uniapp-cli/node_modules/@dcloudio/vue-cli-plugin-uni/packages/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!../../../../../HBuilderX/plugins/uniapp-cli/node_modules/@dcloudio/vue-cli-plugin-uni/packages/webpack-preprocess-loader??ref--17-0!../../../../../HBuilderX/plugins/uniapp-cli/node_modules/@dcloudio/webpack-uni-mp-loader/lib/template.js!../../../../../HBuilderX/plugins/uniapp-cli/node_modules/@dcloudio/vue-cli-plugin-uni/packages/webpack-uni-app-loader/page-meta.js!../../../../../HBuilderX/plugins/uniapp-cli/node_modules/@dcloudio/vue-cli-plugin-uni/packages/vue-loader/lib??vue-loader-options!../../../../../HBuilderX/plugins/uniapp-cli/node_modules/@dcloudio/webpack-uni-mp-loader/lib/style.js!./cangkuyuan_packagedetail.vue?vue&type=template&id=0adfbe60& */ 253);
+/* harmony reexport (safe) */ __webpack_require__.d(__webpack_exports__, "render", function() { return _HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_vue_cli_plugin_uni_packages_vue_loader_lib_loaders_templateLoader_js_vue_loader_options_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_vue_cli_plugin_uni_packages_webpack_preprocess_loader_index_js_ref_17_0_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_webpack_uni_mp_loader_lib_template_js_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_vue_cli_plugin_uni_packages_webpack_uni_app_loader_page_meta_js_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_vue_cli_plugin_uni_packages_vue_loader_lib_index_js_vue_loader_options_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_webpack_uni_mp_loader_lib_style_js_cangkuyuan_packagedetail_vue_vue_type_template_id_0adfbe60___WEBPACK_IMPORTED_MODULE_0__["render"]; });
+
+/* harmony reexport (safe) */ __webpack_require__.d(__webpack_exports__, "staticRenderFns", function() { return _HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_vue_cli_plugin_uni_packages_vue_loader_lib_loaders_templateLoader_js_vue_loader_options_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_vue_cli_plugin_uni_packages_webpack_preprocess_loader_index_js_ref_17_0_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_webpack_uni_mp_loader_lib_template_js_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_vue_cli_plugin_uni_packages_webpack_uni_app_loader_page_meta_js_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_vue_cli_plugin_uni_packages_vue_loader_lib_index_js_vue_loader_options_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_webpack_uni_mp_loader_lib_style_js_cangkuyuan_packagedetail_vue_vue_type_template_id_0adfbe60___WEBPACK_IMPORTED_MODULE_0__["staticRenderFns"]; });
+
+/* harmony reexport (safe) */ __webpack_require__.d(__webpack_exports__, "recyclableRender", function() { return _HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_vue_cli_plugin_uni_packages_vue_loader_lib_loaders_templateLoader_js_vue_loader_options_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_vue_cli_plugin_uni_packages_webpack_preprocess_loader_index_js_ref_17_0_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_webpack_uni_mp_loader_lib_template_js_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_vue_cli_plugin_uni_packages_webpack_uni_app_loader_page_meta_js_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_vue_cli_plugin_uni_packages_vue_loader_lib_index_js_vue_loader_options_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_webpack_uni_mp_loader_lib_style_js_cangkuyuan_packagedetail_vue_vue_type_template_id_0adfbe60___WEBPACK_IMPORTED_MODULE_0__["recyclableRender"]; });
+
+/* harmony reexport (safe) */ __webpack_require__.d(__webpack_exports__, "components", function() { return _HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_vue_cli_plugin_uni_packages_vue_loader_lib_loaders_templateLoader_js_vue_loader_options_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_vue_cli_plugin_uni_packages_webpack_preprocess_loader_index_js_ref_17_0_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_webpack_uni_mp_loader_lib_template_js_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_vue_cli_plugin_uni_packages_webpack_uni_app_loader_page_meta_js_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_vue_cli_plugin_uni_packages_vue_loader_lib_index_js_vue_loader_options_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_webpack_uni_mp_loader_lib_style_js_cangkuyuan_packagedetail_vue_vue_type_template_id_0adfbe60___WEBPACK_IMPORTED_MODULE_0__["components"]; });
+
+
+
+/***/ }),
+
+/***/ 253:
+/*!*********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** ./node_modules/@dcloudio/vue-cli-plugin-uni/packages/vue-loader/lib/loaders/templateLoader.js??vue-loader-options!./node_modules/@dcloudio/vue-cli-plugin-uni/packages/webpack-preprocess-loader??ref--17-0!./node_modules/@dcloudio/webpack-uni-mp-loader/lib/template.js!./node_modules/@dcloudio/vue-cli-plugin-uni/packages/webpack-uni-app-loader/page-meta.js!./node_modules/@dcloudio/vue-cli-plugin-uni/packages/vue-loader/lib??vue-loader-options!./node_modules/@dcloudio/webpack-uni-mp-loader/lib/style.js!D:/2025profile/main_shopkeeper/pages/cangkuyuans/cangkuyuan_packagedetail/cangkuyuan_packagedetail.vue?vue&type=template&id=0adfbe60& ***!
+  \*********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+/*! exports provided: render, staticRenderFns, recyclableRender, components */
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "render", function() { return render; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "staticRenderFns", function() { return staticRenderFns; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "recyclableRender", function() { return recyclableRender; });
+/* harmony export (binding) */ __webpack_require__.d(__webpack_exports__, "components", function() { return components; });
+var components
+try {
+  components = {
+    uniCollapse: function () {
+      return __webpack_require__.e(/*! import() | uni_modules/uni-collapse/components/uni-collapse/uni-collapse */ "uni_modules/uni-collapse/components/uni-collapse/uni-collapse").then(__webpack_require__.bind(null, /*! @/uni_modules/uni-collapse/components/uni-collapse/uni-collapse.vue */ 608))
+    },
+    uniCollapseItem: function () {
+      return __webpack_require__.e(/*! import() | uni_modules/uni-collapse/components/uni-collapse-item/uni-collapse-item */ "uni_modules/uni-collapse/components/uni-collapse-item/uni-collapse-item").then(__webpack_require__.bind(null, /*! @/uni_modules/uni-collapse/components/uni-collapse-item/uni-collapse-item.vue */ 615))
+    },
+  }
+} catch (e) {
+  if (
+    e.message.indexOf("Cannot find module") !== -1 &&
+    e.message.indexOf(".vue") !== -1
+  ) {
+    console.error(e.message)
+    console.error("1. 排查组件名称拼写是否正确")
+    console.error(
+      "2. 排查组件是否符合 easycom 规范，文档：https://uniapp.dcloud.net.cn/collocation/pages?id=easycom"
+    )
+    console.error(
+      "3. 若组件不符合 easycom 规范，需手动引入，并在 components 中注册该组件"
+    )
+  } else {
+    throw e
+  }
+}
+var render = function () {
+  var _vm = this
+  var _h = _vm.$createElement
+  var _c = _vm._self._c || _h
+  var m0 = _vm.$t("包裹单号")
+  var m1 = _vm.$t("请输入包裹单号")
+  var m2 = _vm.$t("扫码")
+  var m3 = _vm.keeper.fahuocang.is_shop == 1 ? _vm.$t("入库仓库") : null
+  var m4 =
+    _vm.setting.usercode_mode &&
+    _vm.setting.usercode_mode.is_show != 1 &&
+    _vm.keeper.fahuocang.is_user == 1
+      ? _vm.$t("用户ID")
+      : null
+  var m5 =
+    _vm.setting.usercode_mode &&
+    _vm.setting.usercode_mode.is_show != 1 &&
+    _vm.keeper.fahuocang.is_user == 1
+      ? _vm.$t("请输入所属用户ID")
+      : null
+  var m6 =
+    _vm.setting.usercode_mode &&
+    _vm.setting.usercode_mode.is_show != 0 &&
+    _vm.keeper.fahuocang.is_user == 1
+      ? _vm.$t("用户编号")
+      : null
+  var m7 =
+    _vm.setting.usercode_mode &&
+    _vm.setting.usercode_mode.is_show != 0 &&
+    _vm.keeper.fahuocang.is_user == 1
+      ? _vm.$t("请输入用户编号")
+      : null
+  var m8 = _vm.keeper.fahuocang.is_usermark == 1 ? _vm.$t("用户唛头") : null
+  var m9 =
+    _vm.keeper.fahuocang.is_usermark == 1 ? _vm.$t("请输入用户唛头") : null
+  var m10 = _vm.keeper.fahuocang.is_shelf == 1 ? _vm.$t("所在货架") : null
+  var m11 = _vm.keeper.fahuocang.is_shelf == 1 ? _vm.$t("包裹不在货架上") : null
+  var m12 = _vm.keeper.fahuocang.is_shelf == 1 ? _vm.$t("扫码") : null
+  var m13 = _vm.keeper.fahuocang.is_shelfchoose == 1 ? _vm.$t("选择货架") : null
+  var m14 = _vm.keeper.fahuocang.is_category == 1 ? _vm.$t("物品品类") : null
+  var m15 =
+    _vm.setting.is_hotcategory == 1 && _vm.keeper.fahuocang.is_hot == 1
+      ? _vm.$t("热门分类")
+      : null
+  var m16 = _vm.userclient.yubao.is_goodslist == 1 ? _vm.$t("物品信息") : null
+  var l0 =
+    _vm.userclient.yubao.is_goodslist == 1
+      ? _vm.__map(_vm.goodslist, function (goods, index) {
+          var $orig = _vm.__get_orig(goods)
+          var m17 = !goods.pinming ? _vm.$t("请输入物品名称") : null
+          var m18 = _vm.userclient.goods.is_barcode == 1 ? _vm.$t("条码") : null
+          var m19 =
+            _vm.userclient.goods.is_goods_name == 1 ? _vm.$t("品名") : null
+          var m20 =
+            _vm.userclient.goods.is_goods_name_en == 1
+              ? _vm.$t("英文品名")
+              : null
+          var m21 =
+            _vm.userclient.goods.is_goods_name_jp == 1
+              ? _vm.$t("日文品名")
+              : null
+          var m22 = _vm.userclient.goods.is_price == 1 ? _vm.$t("单价") : null
+          var m23 = _vm.$t("数量")
+          var m24 =
+            _vm.userclient.goods.is_gross_weight == 1 ? _vm.$t("毛重") : null
+          var m25 =
+            _vm.userclient.goods.is_net_weight == 1 ? _vm.$t("净重") : null
+          var m26 = _vm.userclient.goods.is_brand == 1 ? _vm.$t("品牌") : null
+          var m27 = _vm.userclient.goods.is_spec == 1 ? _vm.$t("规格") : null
+          var m28 = _vm.userclient.goods.is_depth == 1 ? _vm.$t("长") : null
+          var m29 = _vm.userclient.goods.is_depth == 1 ? _vm.$t("宽") : null
+          var m30 = _vm.userclient.goods.is_depth == 1 ? _vm.$t("高") : null
+          return {
+            $orig: $orig,
+            m17: m17,
+            m18: m18,
+            m19: m19,
+            m20: m20,
+            m21: m21,
+            m22: m22,
+            m23: m23,
+            m24: m24,
+            m25: m25,
+            m26: m26,
+            m27: m27,
+            m28: m28,
+            m29: m29,
+            m30: m30,
+          }
+        })
+      : null
+  var m31 = _vm.keeper.fahuocang.is_weight == 1 ? _vm.$t("重量") : null
+  var m32 =
+    _vm.keeper.fahuocang.is_weight == 1 ? _vm.$t("请输入包裹重量") : null
+  var m33 = _vm.keeper.fahuocang.is_vol == 1 ? _vm.$t("包裹体积(选填)") : null
+  var m34 = _vm.keeper.fahuocang.is_vol == 1 ? _vm.$t("长") : null
+  var m35 = _vm.keeper.fahuocang.is_vol == 1 ? _vm.$t("单位") : null
+  var m36 = _vm.keeper.fahuocang.is_vol == 1 ? _vm.$t("宽") : null
+  var m37 = _vm.keeper.fahuocang.is_vol == 1 ? _vm.$t("单位") : null
+  var m38 = _vm.keeper.fahuocang.is_vol == 1 ? _vm.$t("高") : null
+  var m39 = _vm.keeper.fahuocang.is_vol == 1 ? _vm.$t("单位") : null
+  var m40 =
+    _vm.keeper.fahuocang.is_remark == 1 && _vm.arrlist.remark
+      ? _vm.$t("用户备注")
+      : null
+  var m41 = _vm.keeper.fahuocang.is_adminremark == 1 ? _vm.$t("包裹备注") : null
+  var m42 =
+    _vm.keeper.fahuocang.is_adminremark == 1 ? _vm.$t("请输入备注...") : null
+  var m43 =
+    _vm.keeper.fahuocang.is_photo == 1
+      ? _vm.$t("拍照上传(双击图片可删除)")
+      : null
+  var m44 = _vm.is_verify == 0 ? _vm.$t("核验完成") : null
+  _vm.$mp.data = Object.assign(
+    {},
+    {
+      $root: {
+        m0: m0,
+        m1: m1,
+        m2: m2,
+        m3: m3,
+        m4: m4,
+        m5: m5,
+        m6: m6,
+        m7: m7,
+        m8: m8,
+        m9: m9,
+        m10: m10,
+        m11: m11,
+        m12: m12,
+        m13: m13,
+        m14: m14,
+        m15: m15,
+        m16: m16,
+        l0: l0,
+        m31: m31,
+        m32: m32,
+        m33: m33,
+        m34: m34,
+        m35: m35,
+        m36: m36,
+        m37: m37,
+        m38: m38,
+        m39: m39,
+        m40: m40,
+        m41: m41,
+        m42: m42,
+        m43: m43,
+        m44: m44,
+      },
+    }
+  )
+}
+var recyclableRender = false
+var staticRenderFns = []
+render._withStripped = true
+
+
+
+/***/ }),
+
+/***/ 254:
+/*!***************************************************************************************************************************************!*\
+  !*** D:/2025profile/main_shopkeeper/pages/cangkuyuans/cangkuyuan_packagedetail/cangkuyuan_packagedetail.vue?vue&type=script&lang=js& ***!
+  \***************************************************************************************************************************************/
+/*! no static exports found */
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony import */ var _HBuilderX_plugins_uniapp_cli_node_modules_babel_loader_lib_index_js_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_vue_cli_plugin_uni_packages_webpack_preprocess_loader_index_js_ref_13_1_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_webpack_uni_mp_loader_lib_script_js_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_vue_cli_plugin_uni_packages_vue_loader_lib_index_js_vue_loader_options_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_webpack_uni_mp_loader_lib_style_js_cangkuyuan_packagedetail_vue_vue_type_script_lang_js___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! -!../../../../../HBuilderX/plugins/uniapp-cli/node_modules/babel-loader/lib!../../../../../HBuilderX/plugins/uniapp-cli/node_modules/@dcloudio/vue-cli-plugin-uni/packages/webpack-preprocess-loader??ref--13-1!../../../../../HBuilderX/plugins/uniapp-cli/node_modules/@dcloudio/webpack-uni-mp-loader/lib/script.js!../../../../../HBuilderX/plugins/uniapp-cli/node_modules/@dcloudio/vue-cli-plugin-uni/packages/vue-loader/lib??vue-loader-options!../../../../../HBuilderX/plugins/uniapp-cli/node_modules/@dcloudio/webpack-uni-mp-loader/lib/style.js!./cangkuyuan_packagedetail.vue?vue&type=script&lang=js& */ 255);
+/* harmony import */ var _HBuilderX_plugins_uniapp_cli_node_modules_babel_loader_lib_index_js_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_vue_cli_plugin_uni_packages_webpack_preprocess_loader_index_js_ref_13_1_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_webpack_uni_mp_loader_lib_script_js_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_vue_cli_plugin_uni_packages_vue_loader_lib_index_js_vue_loader_options_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_webpack_uni_mp_loader_lib_style_js_cangkuyuan_packagedetail_vue_vue_type_script_lang_js___WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_HBuilderX_plugins_uniapp_cli_node_modules_babel_loader_lib_index_js_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_vue_cli_plugin_uni_packages_webpack_preprocess_loader_index_js_ref_13_1_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_webpack_uni_mp_loader_lib_script_js_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_vue_cli_plugin_uni_packages_vue_loader_lib_index_js_vue_loader_options_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_webpack_uni_mp_loader_lib_style_js_cangkuyuan_packagedetail_vue_vue_type_script_lang_js___WEBPACK_IMPORTED_MODULE_0__);
+/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _HBuilderX_plugins_uniapp_cli_node_modules_babel_loader_lib_index_js_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_vue_cli_plugin_uni_packages_webpack_preprocess_loader_index_js_ref_13_1_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_webpack_uni_mp_loader_lib_script_js_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_vue_cli_plugin_uni_packages_vue_loader_lib_index_js_vue_loader_options_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_webpack_uni_mp_loader_lib_style_js_cangkuyuan_packagedetail_vue_vue_type_script_lang_js___WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _HBuilderX_plugins_uniapp_cli_node_modules_babel_loader_lib_index_js_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_vue_cli_plugin_uni_packages_webpack_preprocess_loader_index_js_ref_13_1_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_webpack_uni_mp_loader_lib_script_js_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_vue_cli_plugin_uni_packages_vue_loader_lib_index_js_vue_loader_options_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_webpack_uni_mp_loader_lib_style_js_cangkuyuan_packagedetail_vue_vue_type_script_lang_js___WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
+ /* harmony default export */ __webpack_exports__["default"] = (_HBuilderX_plugins_uniapp_cli_node_modules_babel_loader_lib_index_js_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_vue_cli_plugin_uni_packages_webpack_preprocess_loader_index_js_ref_13_1_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_webpack_uni_mp_loader_lib_script_js_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_vue_cli_plugin_uni_packages_vue_loader_lib_index_js_vue_loader_options_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_webpack_uni_mp_loader_lib_style_js_cangkuyuan_packagedetail_vue_vue_type_script_lang_js___WEBPACK_IMPORTED_MODULE_0___default.a); 
+
+/***/ }),
+
+/***/ 255:
+/*!**********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** ./node_modules/babel-loader/lib!./node_modules/@dcloudio/vue-cli-plugin-uni/packages/webpack-preprocess-loader??ref--13-1!./node_modules/@dcloudio/webpack-uni-mp-loader/lib/script.js!./node_modules/@dcloudio/vue-cli-plugin-uni/packages/vue-loader/lib??vue-loader-options!./node_modules/@dcloudio/webpack-uni-mp-loader/lib/style.js!D:/2025profile/main_shopkeeper/pages/cangkuyuans/cangkuyuan_packagedetail/cangkuyuan_packagedetail.vue?vue&type=script&lang=js& ***!
+  \**********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+/*! no static exports found */
+/***/ (function(module, exports, __webpack_require__) {
+
+"use strict";
+/* WEBPACK VAR INJECTION */(function(uni) {
+
+var _interopRequireDefault = __webpack_require__(/*! @babel/runtime/helpers/interopRequireDefault */ 4);
+Object.defineProperty(exports, "__esModule", {
+  value: true
+});
+exports.default = void 0;
+var _regenerator = _interopRequireDefault(__webpack_require__(/*! @babel/runtime/regenerator */ 64));
+var _asyncToGenerator2 = _interopRequireDefault(__webpack_require__(/*! @babel/runtime/helpers/asyncToGenerator */ 66));
+var _typeof2 = _interopRequireDefault(__webpack_require__(/*! @babel/runtime/helpers/typeof */ 13));
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+
+// pages/shouye/shouye_zkc/shouye_zkc.js
+var app = getApp();
+var request = __webpack_require__(/*! ../../../utils/require */ 173);
+var _default = {
+  data: function data() {
+    return {
+      goodslist: [{
+        barcode: '',
+        pinming: '',
+        goods_name: '',
+        goods_name_en: '',
+        goods_name_jp: '',
+        brand: '',
+        spec: '',
+        gross_weight: '',
+        net_weight: '',
+        depth: '',
+        width: '',
+        height: '',
+        danjia: '',
+        shuliang: 1
+      }],
+      navH: 0,
+      uindex: 0,
+      usermarklist: [{
+        'mark': '请先输入用户信息'
+      }],
+      shelf: [{
+        'shelf_name': '请先选择货架'
+      }],
+      sindex: 0,
+      shelf_id: 0,
+      shelfunit: [{
+        'shelf_unit_no': '请先选择货位'
+      }],
+      shindex: 0,
+      gaodu: app.globalData.height,
+      gaodutops: app.globalData.top,
+      imgUrl: app.globalData.imgUrl,
+      setting: uni.getStorageSync('setting'),
+      keeper: uni.getStorageSync('keeper'),
+      userclient: '',
+      remark: "",
+      usermark: "",
+      weight_mode: uni.getStorageSync('weight_mode'),
+      price_mode: uni.getStorageSync('price_mode'),
+      //1是仓库员，2是分拣员，3是打包员
+      rukudanhao: '',
+      optionsid: 0,
+      arrlist: {
+        storage: {
+          shop_name: '',
+          shop_id: 0
+        },
+        remark: ''
+      },
+      suozaihuojias: '',
+      shangpinnames: '请选择商品品类',
+      shangpinids: '',
+      //所在货架
+      scanCodeMsghuojia: '',
+      class_ids: '',
+      //扫码货架
+      huojialist: '',
+      zhongliang: '',
+      fenjianhuojia: {},
+      yonghuid: '',
+      userCode: '',
+      is_pre: 0,
+      //没有找到
+      length: '',
+      weight: '',
+      width: '',
+      height: '',
+      admin_remrk: '',
+      kuaidiid: '',
+      danhao: '',
+      imageSrc: [],
+      imageIds: [],
+      shujulister: [],
+      cunruid: [],
+      is_verify: 0,
+      clickTimer: null,
+      // 用于检测双击
+      clickIndex: -1 // 记录上次点击的图片索引
+    };
+  }
+  /**
+   * 生命周期函数--监听页面加载
+   */
+  ,
+  onLoad: function onLoad(options) {
+    var that = this;
+    that.optionsid = options.id;
+    that.scanCodeMsg = options.scanCode;
+    that.getshangpinpinlei();
+    if (options.scanCode != '' && options.scanCode != undefined) {
+      that.huojiabaoguo(options.scanCode);
+    }
+    that.baoguoxqFun();
+  },
+  onShow: function onShow() {
+    var that = this;
+    var pages = getCurrentPages();
+    var currPage = pages[pages.length - 1];
+    if (currPage.ids) {
+      this.shangpinids = currPage.ids;
+      //返回商品品类
+      this.shangpinnames = currPage.names; //返回商品品类
+    }
+
+    that.serviceFun();
+    if (currPage.data && currPage.data.sku_id) {
+      that.sku_id = currPage.data.sku_id;
+      that.getSkuplus(that.sku_index, that.sku_id);
+    }
+    that.guojiaid = currPage.guojiaid || '';
+    that.guojianame = currPage.guojianame || '';
+    that.sku_id = '';
+  },
+  /**
+   * 生命周期函数--监听页面初次渲染完成
+   */
+  onReady: function onReady() {},
+  /**
+   * 生命周期函数--监听页面隐藏
+   */
+  onHide: function onHide() {},
+  /**
+   * 生命周期函数--监听页面卸载
+   */
+  onUnload: function onUnload() {},
+  /**
+   * 页面相关事件处理函数--监听用户下拉动作
+   */
+  onPullDownRefresh: function onPullDownRefresh() {},
+  /**
+   * 页面上拉触底事件的处理函数
+   */
+  onReachBottom: function onReachBottom() {},
+  /**
+   * 用户点击右上角分享
+   */
+  onShareAppMessage: function onShareAppMessage() {},
+  methods: {
+    heyanpass: function heyanpass() {
+      this.is_verify = 1;
+    },
+    // 获取完整图片URL
+    getFullImageUrl: function getFullImageUrl(url) {
+      if (!url) return '';
+      // 处理字符串类型：可能是路径字符串，也可能是对象转字符串
+      var path = url;
+      if ((0, _typeof2.default)(url) === 'object' && url.file_path) {
+        path = url.file_path;
+      }
+      if (!path) return '';
+      // 如果已经是完整URL（包含 http:// 或 https://），直接返回
+      if (path.indexOf('http://') === 0 || path.indexOf('https://') === 0) {
+        return path;
+      }
+      // 如果路径以 / 开头，需要拼接完整URL
+      if (path.indexOf('/') === 0) {
+        return app.globalData['url'] + path;
+      }
+      // 否则也拼接完整URL
+      return app.globalData['url'] + '/' + path;
+    },
+    // 处理图片点击：单击预览，双击删除
+    handleImageClick: function handleImageClick(e) {
+      var _this = this;
+      var that = this;
+      var index = e.currentTarget.dataset.index;
+
+      // 如果点击的是同一张图片，且在300ms内，认为是双击
+      if (this.clickIndex === index && this.clickTimer) {
+        clearTimeout(this.clickTimer);
+        this.clickTimer = null;
+        this.clickIndex = -1;
+        // 双击删除
+        this.deleteimg(e);
+        return;
+      }
+
+      // 单击预览
+      this.clickIndex = index;
+      if (this.clickTimer) {
+        clearTimeout(this.clickTimer);
+      }
+      this.clickTimer = setTimeout(function () {
+        // 单击预览图片 - 转换为完整URL
+        var urls = _this.imageSrc.map(function (item) {
+          // 兼容对象和字符串两种格式
+          var path = (0, _typeof2.default)(item) === 'object' ? item.file_path : item;
+          return _this.getFullImageUrl(path);
+        });
+        var currentPath = (0, _typeof2.default)(_this.imageSrc[index]) === 'object' ? _this.imageSrc[index].file_path : _this.imageSrc[index];
+        var current = _this.getFullImageUrl(currentPath);
+        uni.previewImage({
+          urls: urls,
+          current: current
+        });
+        _this.clickIndex = -1;
+        _this.clickTimer = null;
+      }, 300);
+    },
+    //包裹详情
+    baoguoxqFun: function baoguoxqFun() {
+      var that = this;
+      var data = {
+        token: uni.getStorageSync('token'),
+        id: that.optionsid
+      };
+      request.post("index.php?s=/api/userOpration/packagedetails&wxapp_id=" + uni.getStorageSync('web_id'), data).then(function (res) {
+        if (res.data.code == 1) {
+          var detail = res.data.data;
+          that.danhao = res.data.data.express_num;
+          that.userCode = res.data.data.member ? res.data.data.member.user_code : '';
+          that.yonghuid = res.data.data.member ? res.data.data.member.user_id : '';
+          that.arrlist.storage.shop_id = res.data.data.storage_id;
+          that.arrlist.storage.shop_name = res.data.data.storage.shop_name;
+          that.remark = res.data.data.admin_remark;
+          that.usermark = res.data.data.usermark;
+          that.length = res.data.data.length;
+          that.width = res.data.data.width;
+          that.height = res.data.data.height;
+          that.weight = res.data.data.weight;
+          that.arrlist.id = res.data.data.id;
+          that.is_verify = res.data.data.is_verify;
+          for (var i = 0; i < res.data.data.packageimage.length; i++) {
+            that.imageSrc.push(res.data.data.packageimage[i].filepackage.file_path);
+            that.imageIds.push(res.data.data.packageimage[i].filepackage.file_id);
+          }
+          for (var i = 0; i < detail.packitem.length; i++) {
+            if (i >= 1) {
+              that.getData();
+            }
+            console.log(detail.packitem[i].barcode);
+            that.goodslist[i].barcode = detail.packitem[i].barcode ? detail.packitem[i].barcode : "";
+            that.goodslist[i].pinming = detail.packitem[i].goods_name ? detail.packitem[i].goods_name : "";
+            that.goodslist[i].danjia = detail.packitem[i].price ? detail.packitem[i].price : "";
+            that.goodslist[i].goods_name_en = detail.packitem[i].goods_name_en ? detail.packitem[i].goods_name_en : "";
+            that.goodslist[i].goods_name_jp = detail.packitem[i].goods_name_jp ? detail.packitem[i].goods_name_jp : "";
+            that.goodslist[i].brand = detail.packitem[i].brand ? detail.packitem[i].brand : "";
+            that.goodslist[i].spec = detail.packitem[i].spec ? detail.packitem[i].spec : "";
+            that.goodslist[i].gross_weight = detail.packitem[i].gross_weight ? detail.packitem[i].gross_weight : "";
+            that.goodslist[i].net_weight = detail.packitem[i].net_weight ? detail.packitem[i].net_weight : "";
+            that.goodslist[i].depth = detail.packitem[i].depth ? detail.packitem[i].depth : "";
+            that.goodslist[i].width = detail.packitem[i].width ? detail.packitem[i].width : "";
+            that.goodslist[i].height = detail.packitem[i].height ? detail.packitem[i].height : "";
+            that.shangpinids = detail.packitem[i].cllass_id ? detail.packitem[i].cllass_id : "";
+            that.shangpinnames = detail.packitem[i].class_name ? detail.packitem[i].class_name : "";
+          }
+          console.log(that.goodslist, 9999);
+        }
+      });
+    },
+    deleteimg: function deleteimg(e) {
+      console.log(e, 99000);
+      var that = this;
+      var imglist = that.imageSrc;
+      var index = e.currentTarget.dataset.index;
+      var deleteid = this.imageIds[index];
+      //splice会改变原数组
+      var imageIdlist = that.imageIds;
+      imglist.splice(index, 1);
+      imageIdlist.splice(index, 1);
+      this.imageIds = imageIdlist;
+      console.log(this.imageIds, 999);
+      var data = {
+        token: uni.getStorageSync('token'),
+        id: that.arrlist.id,
+        imageId: deleteid
+      };
+      request.post("index.php?s=/api/userOpration/deleteImage&wxapp_id=" + uni.getStorageSync('web_id'), data).then(function (res) {
+        if (res.data.code == 1) {}
+      });
+    },
+    //扫码
+    getScanSku: function getScanSku(e) {
+      var that = this;
+      uni.scanCode({
+        //扫描API
+        scanType: ['qrCode', 'barCode', 'datamatrix', 'pdf417'],
+        success: function success(res) {
+          console.log(res, 99000);
+          //扫描成功
+          that.getSku(e, res.result);
+        }
+      });
+    },
+    getSkuplus: function getSkuplus(a, e) {
+      var _this2 = this;
+      var that = this;
+      var data = {
+        token: uni.getStorageSync('token'),
+        barcode: e
+      };
+      request.post("index.php?s=/api/page/getbarcode&wxapp_id=" + uni.getStorageSync('web_id'), data).then(function (res) {
+        if (res.data.code == 1) {
+          if (res.data.data) {
+            console.log(res.data.data.barcode, 999);
+            for (var i = 0; i < that.goodslist.length; i++) {
+              if (that.goodslist[i].barcode == res.data.data.barcode) {
+                that.goodslist[i].shuliang = Number(that.goodslist[i].shuliang) + 1;
+                that.wupinjiazhi = Number(that.wupinjiazhi) + Number(that.goodslist[i].danjia);
+                return;
+              }
+            }
+            _this2.wupinjiazhi = Number(that.wupinjiazhi) - Number(_this2.goodslist[a].danjia) * Number(_this2.goodslist[a].shuliang) + Number(res.data.data.price) * Number(_this2.goodslist[a].shuliang);
+            _this2.goodslist[a].barcode = res.data.data.barcode;
+            _this2.goodslist[a].pinming = res.data.data.goods_name;
+            _this2.goodslist[a].danjia = res.data.data.price;
+            _this2.goodslist[a].goods_name_en = res.data.data.goods_name_en;
+            _this2.goodslist[a].goods_name_jp = res.data.data.goods_name_jp;
+            _this2.goodslist[a].brand = res.data.data.brand;
+            _this2.goodslist[a].spec = res.data.data.spec;
+            _this2.goodslist[a].gross_weight = res.data.data.gross_weight;
+            _this2.goodslist[a].net_weight = res.data.data.net_weight;
+            _this2.goodslist[a].depth = res.data.data.depth;
+            _this2.goodslist[a].width = res.data.data.width;
+            _this2.goodslist[a].height = res.data.data.height;
+          } else {
+            _this2.goodslist[a].barcode = e;
+          }
+        } else {
+          uni.showToast({
+            title: res.data.msg,
+            icon: 'none'
+          });
+        }
+      });
+    },
+    getSku: function getSku(a, e) {
+      var _this3 = this;
+      var that = this;
+      var data = {
+        token: uni.getStorageSync('token'),
+        barcode: e
+      };
+      request.post("index.php?s=/api/page/getbarcode&wxapp_id=" + uni.getStorageSync('web_id'), data).then(function (res) {
+        if (res.data.code == 1) {
+          if (res.data.data) {
+            console.log(res.data.data.barcode, 999);
+            for (var i = 0; i < that.goodslist.length; i++) {
+              if (that.goodslist[i].barcode == res.data.data.barcode) {
+                that.goodslist[i].shuliang = Number(that.goodslist[i].shuliang) + 1;
+                that.wupinjiazhi = Number(that.wupinjiazhi) + Number(that.goodslist[i].danjia);
+                return;
+              }
+            }
+            console.log(a, 9909);
+            _this3.wupinjiazhi = Number(that.wupinjiazhi) - Number(_this3.goodslist[a].danjia) * Number(_this3.goodslist[a].shuliang) + Number(res.data.data.price) * Number(_this3.goodslist[a].shuliang);
+            _this3.goodslist[a].barcode = res.data.data.barcode;
+            _this3.goodslist[a].pinming = res.data.data.goods_name;
+            _this3.goodslist[a].danjia = res.data.data.price;
+            _this3.goodslist[a].goods_name_en = res.data.data.goods_name_en;
+            _this3.goodslist[a].goods_name_jp = res.data.data.goods_name_jp;
+            _this3.goodslist[a].brand = res.data.data.brand;
+            _this3.goodslist[a].spec = res.data.data.spec;
+            _this3.goodslist[a].gross_weight = res.data.data.gross_weight;
+            _this3.goodslist[a].net_weight = res.data.data.net_weight;
+            _this3.goodslist[a].depth = res.data.data.depth;
+            _this3.goodslist[a].width = res.data.data.width;
+            _this3.goodslist[a].height = res.data.data.height;
+            // this.wupinjiazhi =  Number(that.wupinjiazhi) + Number(res.data.data.price)  
+          } else {
+            _this3.goodslist[a].barcode = e;
+          }
+        } else {
+          uni.showToast({
+            title: res.data.msg,
+            icon: 'none'
+          });
+        }
+      });
+    },
+    pinmingFun: function pinmingFun(e) {
+      var index = e.currentTarget.dataset.index;
+      this.goodslist[index].pinming = e.detail.value;
+    },
+    goodsnameenFun: function goodsnameenFun(e) {
+      var index = e.currentTarget.dataset.index;
+      this.goodslist[index].goods_name_en = e.detail.value;
+    },
+    goodsnamejpFun: function goodsnamejpFun(e) {
+      var index = e.currentTarget.dataset.index;
+      this.goodslist[index].goods_name_jp = e.detail.value;
+    },
+    brandFun: function brandFun(e) {
+      var index = e.currentTarget.dataset.index;
+      this.goodslist[index].brand = e.detail.value;
+    },
+    specFun: function specFun(e) {
+      var index = e.currentTarget.dataset.index;
+      this.goodslist[index].spec = e.detail.value;
+    },
+    depthFun: function depthFun(e) {
+      var index = e.currentTarget.dataset.index;
+      this.goodslist[index].depth = e.detail.value;
+    },
+    widthFun: function widthFun(e) {
+      var index = e.currentTarget.dataset.index;
+      this.goodslist[index].width = e.detail.value;
+    },
+    heightFun: function heightFun(e) {
+      var index = e.currentTarget.dataset.index;
+      this.goodslist[index].height = e.detail.value;
+    },
+    barcodeFun: function barcodeFun(e) {
+      var index = e.currentTarget.dataset.index;
+      this.goodslist[index].barcode = e.detail.value;
+    },
+    grossweightFun: function grossweightFun(e) {
+      var index = e.currentTarget.dataset.index;
+      this.goodslist[index].gross_weight = e.detail.value;
+    },
+    netweightFun: function netweightFun(e) {
+      var index = e.currentTarget.dataset.index;
+      this.goodslist[index].net_weight = e.detail.value;
+    },
+    danjiaFun: function danjiaFun(e) {
+      var index = e.currentTarget.dataset.index;
+      this.goodslist[index].danjia = e.detail.value;
+      this.wupinjiazhi = 0;
+      if (index == 0) {
+        this.wupinjiazhi = this.goodslist[index].danjia * this.goodslist[index].shuliang;
+      } else {
+        for (var i = 0; i < index; i++) {
+          this.wupinjiazhi += this.goodslist[i].danjia * this.goodslist[i].shuliang;
+        }
+      }
+    },
+    shuliangFun: function shuliangFun(e) {
+      var index = e.currentTarget.dataset.index;
+      this.goodslist[index].shuliang = e.detail.value;
+      this.wupinjiazhi = 0;
+      if (index == 0) {
+        this.wupinjiazhi = this.goodslist[index].danjia * this.goodslist[index].shuliang;
+      } else {
+        for (var i = 0; i <= index; i++) {
+          this.wupinjiazhi = this.wupinjiazhi + this.goodslist[i].danjia * this.goodslist[i].shuliang;
+          console.log(this.wupinjiazhi, 7876545);
+        }
+      }
+    },
+    jumptosearchgoods: function jumptosearchgoods(e) {
+      var index = e;
+      this.sku_index = e, uni.navigateTo({
+        url: '/pages/cangkuyuans/goodslist/goodslist?search=' + this.goodslist[index].pinming
+      });
+    },
+    deleteData: function deleteData(e) {
+      var that = this;
+      that.wupinjiazhi = Number(that.wupinjiazhi) - Number(that.goodslist[e].danjia) * Number(that.goodslist[e].shuliang);
+      this.goodslist.splice(e, 1);
+    },
+    getData: function getData() {
+      var _this4 = this;
+      return (0, _asyncToGenerator2.default)( /*#__PURE__*/_regenerator.default.mark(function _callee() {
+        var a, res;
+        return _regenerator.default.wrap(function _callee$(_context) {
+          while (1) {
+            switch (_context.prev = _context.next) {
+              case 0:
+                try {
+                  a = [{
+                    barcode: '',
+                    pinming: '',
+                    goods_name_en: '',
+                    goods_name_jp: '',
+                    brand: '',
+                    spec: '',
+                    gross_weight: '',
+                    net_weight: '',
+                    depth: '',
+                    width: '',
+                    height: '',
+                    danjia: '',
+                    shuliang: 1
+                  }];
+                  res = _this4.goodslist.concat(a);
+                  _this4.goodslist = res;
+                } catch (err) {
+                  console.error(err);
+                }
+              case 1:
+              case "end":
+                return _context.stop();
+            }
+          }
+        }, _callee);
+      }))();
+    },
+    bindPickerChange: function bindPickerChange(e) {
+      this.uindex = e.detail.value;
+      this.usermark = this.usermarklist[this.uindex].mark;
+    },
+    bindShelfChange: function bindShelfChange(e) {
+      this.sindex = e.detail.value;
+      this.shelf_id = this.shelf[this.sindex].id;
+      this.getshelfunit();
+    },
+    bindShelfunitChange: function bindShelfunitChange(e) {
+      this.shindex = e.detail.value;
+      this.fenjianhuojia.shelf_unit_id = this.shelfunit[this.shindex].shelf_unit_id;
+    },
+    serviceFun: function serviceFun() {
+      var that = this;
+      var data = {
+        token: uni.getStorageSync('token')
+      };
+      request.post("index.php?s=/api/page/service&wxapp_id=" + uni.getStorageSync('web_id'), data).then(function (res) {
+        if (res.data.code == 1) {
+          that.keeper = res.data.data.keeper;
+          that.userclient = res.data.data.userclient;
+          if (that.keeper.fahuocang.is_shelfchoose == 1) {
+            that.shelflistFun();
+          }
+          console.log(that.setting, 98765);
+          uni.setStorageSync('setting', res.data.data.values);
+          uni.setStorageSync('paytype', res.data.data.paytype);
+          uni.setStorageSync('copyright', res.data.data.copyright);
+          uni.setStorageSync('weight_mode', res.data.data.values.weight_mode);
+          uni.setStorageSync('price_mode', res.data.data.values.price_mode);
+          uni.setStorageSync('appname', res.data.data.values.name);
+          uni.setStorageSync('is_packagestation', res.data.data.values.is_packagestation);
+          uni.setStorageSync('is_categorysearch', res.data.data.values.is_categorysearch);
+          uni.setStorageSync('address_setting', res.data.data.values.address_setting);
+          uni.setStorageSync('menu_type', res.data.data.values.menu_type);
+        } else {
+          uni.showToast({
+            title: res.data.msg,
+            icon: 'none'
+          });
+        }
+      });
+    },
+    shelflistFun: function shelflistFun() {
+      var that = this;
+      var data = {
+        token: uni.getStorageSync('token')
+      };
+      request.post("index.php?s=/api/warehouse/shelflists&wxapp_id=" + uni.getStorageSync('web_id'), data).then(function (res) {
+        if (res.data.code == 1) {
+          that.shelf = res.data.data.list;
+          // if()
+          that.shelf_id = that.shelf.length > 0 ? that.shelf[0].id : 0;
+          if (that.shelf_id > 0) {
+            that.getshelfunit();
+          }
+        } else {
+          uni.showToast({
+            title: res.data.msg,
+            icon: 'none'
+          });
+        }
+      });
+    },
+    getshelfunit: function getshelfunit() {
+      var that = this;
+      var data = {
+        token: uni.getStorageSync('token'),
+        shelf_id: that.shelf_id
+      };
+      request.post("index.php?s=/api/warehouse/shelfunitlists&wxapp_id=" + uni.getStorageSync('web_id'), data).then(function (res) {
+        if (res.data.code == 1) {
+          that.shelfunit = res.data.data.list;
+          console.log(res.data.data.list, 999);
+        } else {
+          uni.showToast({
+            title: res.data.msg,
+            icon: 'none'
+          });
+        }
+      });
+    },
+    //商品品类
+    shangpinpinlei: function shangpinpinlei() {
+      uni.navigateTo({
+        url: "/pages/cangkuyuans/shangpinpinlei/shangpinpinlei"
+      });
+    },
+    yonghuidFun: function yonghuidFun(e) {
+      var _this5 = this;
+      console.log(this.keeper, 6767);
+      this.yonghuid = e.detail.value;
+      //查询下该用户的包裹存在什么货架上
+      if (this.keeper.shopkeeper.is_shelf == 1) {
+        var data = {
+          token: uni.getStorageSync('token'),
+          user_id: this.yonghuid
+        };
+        request.post("index.php?s=/api/userOpration/searchuserShelf&wxapp_id=" + uni.getStorageSync('web_id'), data).then(function (res) {
+          if (res.data.code == 1) {
+            uni.showModal({
+              title: "用户上一个保存在" + res.data.data.shelf.shelf_name + res.data.data.shelf_unit.shelf_unit_no + ",点击确认后该包裹自动存入相同货架货位，点取消则请重新扫货位",
+              success: function success(ress) {
+                if (ress.confirm) {
+                  _this5.fenjianhuojia.shelf_unit_id = res.data.data.shelf_unit_id, _this5.scanCodeMsghuojia = res.data.data.shelf.shelf_name + res.data.data.shelf_unit.shelf_unit_no;
+                } else {
+                  console.log('cancel'); //点击取消之后执行的代码
+                }
+              }
+            });
+          }
+        });
+      }
+
+      if (this.keeper.fahuocang.is_usermark == 1) {
+        request.post("index.php?s=/api/userOpration/getusermark&wxapp_id=" + uni.getStorageSync('web_id'), data).then(function (res) {
+          if (res.data.code == 1) {
+            _this5.usermarklist = res.data.data;
+            _this5.usermark = _this5.usermarklist[_this5.uindex].mark;
+          }
+        });
+      }
+    },
+    userCodeFun: function userCodeFun(e) {
+      var _this6 = this;
+      this.userCode = e.detail.value;
+      //查询下该用户的包裹存在什么货架上
+      if (this.keeper.shopkeeper.is_shelf == 1) {
+        var data = {
+          token: uni.getStorageSync('token'),
+          user_id: this.userCode
+        };
+        request.post("index.php?s=/api/userOpration/searchuserShelf&wxapp_id=" + uni.getStorageSync('web_id'), data).then(function (res) {
+          if (res.data.code == 1) {
+            uni.showModal({
+              title: "用户上一个保存在" + res.data.data.shelf.shelf_name + res.data.data.shelf_unit.shelf_unit_no + ",点击确认后该包裹自动存入相同货架货位，点取消则请重新扫货位",
+              success: function success(ress) {
+                if (ress.confirm) {
+                  _this6.fenjianhuojia.shelf_unit_id = res.data.data.shelf_unit_id, _this6.scanCodeMsghuojia = res.data.data.shelf.shelf_name + res.data.data.shelf_unit.shelf_unit_no;
+                } else {
+                  console.log('cancel'); //点击取消之后执行的代码
+                }
+              }
+            });
+          }
+        });
+      }
+
+      if (this.keeper.fahuocang.is_usermark == 1) {
+        request.post("index.php?s=/api/userOpration/getusermark&wxapp_id=" + uni.getStorageSync('web_id'), data).then(function (res) {
+          if (res.data.code == 1) {
+            _this6.usermarklist = res.data.data;
+            _this6.usermark = _this6.usermarklist[_this6.uindex].mark;
+          }
+        });
+      }
+    },
+    //分拣包裹
+    huojiabaoguo: function huojiabaoguo(e) {
+      var that = this;
+      var data = {
+        token: uni.getStorageSync('token'),
+        code: e
+      };
+      request.post("index.php?s=/api/Useropration/checkPackInStorage&wxapp_id=" + uni.getStorageSync('web_id'), data).then(function (res) {
+        if (res.data.code == 1) {
+          that.zhongliang = res.data.data.weight;
+          that.zlength = res.data.data.length;
+          that.zwidth = res.data.data.width;
+          that.zgao = res.data.data.height;
+          that.zyonghuid = res.data.data.member_id;
+          that.zuserCode = res.data.data.user_code;
+          that.zarrlist = res.data.data;
+        } else {
+          that.sarrlist = {};
+          that.yonghuid = '';
+          that.userCode = '';
+          uni.showToast({
+            title: res.data.msg,
+            icon: 'none'
+          });
+        }
+      });
+    },
+    //分拣货架
+    huojialistFun: function huojialistFun(e) {
+      console.log(e, 'e????jianhuo');
+      var that = this;
+      var data = {
+        token: uni.getStorageSync('token'),
+        code: e
+      };
+      request.post("index.php?s=/api/Useropration/getShelf&wxapp_id=" + uni.getStorageSync('web_id'), data).then(function (res) {
+        if (res.data.code == 1) {
+          that.huojialist = res.data.data.shelf_unit_code;
+          that.scanCodeMsghuojia = res.data.data.shelf_unit_code;
+          that.fenjianhuojia = res.data.data;
+          console.log(res.data.data, 're??');
+        } else {
+          uni.showToast({
+            title: res.data.msg,
+            icon: 'none'
+          });
+        }
+      });
+    },
+    //获取分类
+    getshangpinpinlei: function getshangpinpinlei() {
+      var _this7 = this;
+      var that = this;
+      var data = {};
+      request.get("index.php?s=/api/package/hotcategory&wxapp_id=" + uni.getStorageSync('web_id'), data).then(function (res) {
+        if (res.data.code == 1) {
+          _this7.shujulister = res.data.data;
+          console.log(res.data, 're?????');
+        }
+      });
+    },
+    //所在货架
+    suozaihuojia: function suozaihuojia(e) {
+      console.log(e, 'e????');
+      this.scanCodeMsghuojia = e.detail.value;
+      if (e.detail.value != '') {
+        this.huojialistFun(e.detail.value);
+      }
+    },
+    jumpzuo: function jumpzuo() {
+      uni.navigateBack();
+    },
+    toSelectImage: function toSelectImage() {
+      var that = this;
+      uni.chooseImage({
+        count: 9,
+        // 最多可以选择的图片张数，默认9
+        sizeType: ['original', 'compressed'],
+        //original 原图，compressed 压缩图，默认二者都有
+        sourceType: ['album', 'camera'],
+        success: function success(res) {
+          //判断图片格式
+          uni.showLoading({
+            title: that.$t('上传中...')
+          });
+          console.log(res);
+          // 检查所有图片大小
+          for (var i = 0; i < res.tempFiles.length; i++) {
+            if (res.tempFiles[i]['size'] > 2 * 1024 * 1024) {
+              uni.hideLoading();
+              uni.showToast({
+                title: that.$t('图片大小不能超过2M'),
+                icon: 'none',
+                duration: 3000
+              });
+              return;
+            }
+          }
+          // 上传所有图片
+          var uploadCount = 0;
+          var totalCount = res.tempFiles.length;
+          for (var i = 0; i < res.tempFiles.length; i++) {
+            that.uploadImgFile(res.tempFiles[i], function () {
+              uploadCount++;
+              if (uploadCount >= totalCount) {
+                uni.hideLoading();
+              }
+            });
+          }
+          // 如果没有图片需要上传，隐藏loading
+          if (totalCount === 0) {
+            uni.hideLoading();
+          }
+        }
+      });
+    },
+    uploadImgFile: function uploadImgFile(filePath, callback) {
+      var that = this;
+      console.log(filePath, 77);
+      uni.uploadFile({
+        url: app.globalData['url'] + "/index.php?s=/api/upload/image&wxapp_id=" + uni.getStorageSync('web_id') + "&token=" + uni.getStorageSync('token'),
+        filePath: filePath.path,
+        name: 'iFile',
+        success: function success(response) {
+          var res = JSON.parse(response.data);
+          console.log(res, 987654);
+          if (res.code == 1) {
+            that.imageSrc.push(res.data.file_path);
+            that.imageIds.push(res.data.file_id);
+          }
+          console.log(that.imageSrc, '--666--res');
+          // 调用回调函数
+          if (callback && typeof callback === 'function') {
+            callback();
+          }
+        },
+        fail: function fail(err) {
+          console.log('请求失败_______________', err);
+          // 调用回调函数
+          if (callback && typeof callback === 'function') {
+            callback();
+          }
+        }
+      });
+    },
+    //确认入库按钮
+    saomarukugo: function saomarukugo() {
+      var that = this;
+      var ids = [];
+      if (this.cunruid.length != 0) {
+        for (var i = 0; i < this.cunruid.length; i++) {
+          ids.push(this.cunruid[i].id);
+        }
+        that.shangpinids = ids.toString();
+      }
+      var data = {
+        token: uni.getStorageSync('token'),
+        express_num: that.danhao,
+        id: that.arrlist.id,
+        goodslist: that.goodslist,
+        user_id: that.yonghuid,
+        user_Code: that.userCode,
+        is_pre: that.is_pre,
+        class_ids: that.shangpinids,
+        length: that.length,
+        width: that.width,
+        weight: that.weight,
+        height: that.height,
+        imageIds: that.imageIds,
+        remark: that.remark,
+        shelf_id: that.shelf_id,
+        shelf_unit: that.fenjianhuojia.shelf_unit_id,
+        is_verify: that.is_verify
+      };
+      if (data.express_num == '') {
+        uni.showToast({
+          title: '快递单号不能为空',
+          icon: 'none'
+        });
+        return false;
+      }
+      if (data.user_id == undefined && data.user_Code == undefined && that.keeper.fahuocang.is_user_force == 1) {
+        uni.showToast({
+          title: '用户ID(编号)必填',
+          icon: 'none'
+        });
+        return false;
+      }
+      if (data.shelf_unit == undefined && (that.keeper.fahuocang.is_shelf_force == 1 || that.keeper.fahuocang.is_shelfchoose_force)) {
+        uni.showToast({
+          title: '请先扫描货架',
+          icon: 'none'
+        });
+        return false;
+      }
+      if (data.class_ids == '' && that.keeper.fahuocang.is_category_force == 1) {
+        uni.showToast({
+          title: '请先选择物品品类',
+          icon: 'none'
+        });
+        return false;
+      }
+      if (data.weight == undefined && that.keeper.fahuocang.is_weight_force == 1) {
+        uni.showToast({
+          title: '包裹重量必填',
+          icon: 'none'
+        });
+        return false;
+      }
+      if ((data.length == undefined || data.width == undefined || data.height == undefined) && that.keeper.fahuocang.is_vol_force == 1) {
+        uni.showToast({
+          title: '请输入长宽高',
+          icon: 'none'
+        });
+        return false;
+      }
+      if (data.remark == undefined && that.keeper.fahuocang.is_adminremark_force == 1) {
+        uni.showToast({
+          title: '管理员备注必填',
+          icon: 'none'
+        });
+        return false;
+      }
+      if (data.imageIds.length == 0 && that.keeper.fahuocang.is_photo_force == 1) {
+        uni.showToast({
+          title: '包裹必须拍照后才能提交',
+          icon: 'none'
+        });
+        return false;
+      }
+      request.post("index.php?s=/api/userOpration/editPackagePlus&wxapp_id=" + uni.getStorageSync('web_id'), data).then(function (res) {
+        if (res.data.code == 1) {
+          uni.showToast({
+            title: res.data.data
+          });
+          setTimeout(function () {
+            that.is_pre = 0;
+            that.danhao = '';
+            that.weight = '';
+            that.length = '';
+            that.width = '';
+            that.height = '';
+            that.remark = '';
+            that.imageSrc = [];
+            that.imageIds = [];
+            that.yonghuid = '';
+            that.shangpinids = '';
+            that.shangpinnames = '';
+            that.class_ids = '';
+            that.is_verify = 0;
+            that.cunruid = [];
+            that.scanCodeMsghuojia = '';
+            for (var i = 0; i < that.shujulister.length; i++) {
+              that.shujulister[i].is_show = false;
+            }
+            uni.navigateBack();
+          }, 1000);
+        } else {
+          uni.showToast({
+            title: res.data.msg,
+            icon: 'none'
+          });
+        }
+      });
+    },
+    //入库扫码
+    rukusaomas: function rukusaomas(e) {
+      var that = this;
+      var data = {
+        token: uni.getStorageSync('token'),
+        code: e
+      };
+      request.post("index.php?s=/api/userOpration/checkPack&wxapp_id=" + uni.getStorageSync('web_id'), data).then(function (res) {
+        if (res.data.code == 1) {
+          that.is_pre = res.data.data.is_pre;
+          that.arrlist = res.data.data;
+          that.yonghuid = res.data.data.member_id;
+          if (res.data.data.user_code) {
+            that.userCode = res.data.data.user_code;
+          }
+          that.length = res.data.data.length;
+          that.width = res.data.data.width;
+          that.height = res.data.data.height;
+          that.weight = res.data.data.weight;
+          that.remark = res.data.data.admin_remark;
+        } else if (res.data.code == 2) {
+          console.log(res.data.data, 888);
+          that.is_pre = 0;
+          that.arrlist = res.data.data;
+          that.yonghuid = "";
+        } else {
+          that.is_pre = 0;
+          that.kuaidiid = res.data.data.express_num;
+          that.arrlist = {};
+          that.yonghuid = "";
+          // uni.showToast({
+          //     title: res.data.msg,
+          //     icon: 'none'
+          // }); 
+        }
+      });
+    },
+    getdanhao: function getdanhao(e) {
+      console.log(e);
+      this.danhao = e.detail.value;
+      console.log(e.currentTarget.dataset, '333333');
+      if (e.detail.value != '') {
+        this.rukusaomas(e.detail.value);
+      }
+    },
+    //扫码
+    getScancode: function getScancode(e) {
+      var that = this;
+      uni.scanCode({
+        //扫描API
+        scanType: ['qrCode', 'barCode', 'datamatrix', 'pdf417'],
+        success: function success(res) {
+          //扫描成功
+          that.scanCodeMsg = res.result, that.danhao = res.result;
+          that.rukusaomas(res.result);
+        }
+      });
+    },
+    //所在货架扫码
+    getScancodehuojia: function getScancodehuojia(e) {
+      var that = this;
+      uni.scanCode({
+        //扫描API
+        scanType: ['qrCode', 'barCode', 'datamatrix', 'pdf417'],
+        success: function success(res) {
+          //扫描成功
+          that.huojialistFun(res.result);
+        }
+      });
+    },
+    btnson: function btnson(e) {
+      var that = this;
+      var cunruids = that.cunruid;
+      var shujulists = that.shujulister;
+      if (cunruids.length == 0) {
+        shujulists[e.currentTarget.dataset.index].is_show = true;
+        var items = {
+          id: e.currentTarget.dataset.id
+        };
+        that.cunruid = cunruids.concat(items);
+        that.shujulister = shujulists;
+        console.log(that.cunruid);
+      } else {
+        for (var i = 0; i < cunruids.length; i++) {
+          if (cunruids[i].id == e.currentTarget.dataset.id) {
+            cunruids.splice(i, 1);
+            shujulists[e.currentTarget.dataset.index].is_show = false;
+            that.cunruid = cunruids;
+          } else {
+            var items = {
+              id: e.currentTarget.dataset.id
+            };
+            that.cunruid = cunruids.concat(items);
+            shujulists[e.currentTarget.dataset.index].is_show = true;
+          }
+        }
+        console.log(that.cunruid, 8976);
+      }
+      // that.setData({
+      //     shujulister: shujulists
+      // });
+    }
+  }
+};
+exports.default = _default;
+/* WEBPACK VAR INJECTION */}.call(this, __webpack_require__(/*! ./node_modules/@dcloudio/uni-mp-weixin/dist/index.js */ 2)["default"]))
+
+/***/ }),
+
+/***/ 256:
+/*!***********************************************************************************************************************************************!*\
+  !*** D:/2025profile/main_shopkeeper/pages/cangkuyuans/cangkuyuan_packagedetail/cangkuyuan_packagedetail.vue?vue&type=style&index=0&lang=css& ***!
+  \***********************************************************************************************************************************************/
+/*! no static exports found */
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony import */ var _HBuilderX_plugins_uniapp_cli_node_modules_mini_css_extract_plugin_dist_loader_js_ref_6_oneOf_1_0_HBuilderX_plugins_uniapp_cli_node_modules_css_loader_dist_cjs_js_ref_6_oneOf_1_1_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_vue_cli_plugin_uni_packages_vue_loader_lib_loaders_stylePostLoader_js_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_vue_cli_plugin_uni_packages_webpack_preprocess_loader_index_js_ref_6_oneOf_1_2_HBuilderX_plugins_uniapp_cli_node_modules_postcss_loader_src_index_js_ref_6_oneOf_1_3_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_vue_cli_plugin_uni_packages_vue_loader_lib_index_js_vue_loader_options_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_webpack_uni_mp_loader_lib_style_js_cangkuyuan_packagedetail_vue_vue_type_style_index_0_lang_css___WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! -!../../../../../HBuilderX/plugins/uniapp-cli/node_modules/mini-css-extract-plugin/dist/loader.js??ref--6-oneOf-1-0!../../../../../HBuilderX/plugins/uniapp-cli/node_modules/css-loader/dist/cjs.js??ref--6-oneOf-1-1!../../../../../HBuilderX/plugins/uniapp-cli/node_modules/@dcloudio/vue-cli-plugin-uni/packages/vue-loader/lib/loaders/stylePostLoader.js!../../../../../HBuilderX/plugins/uniapp-cli/node_modules/@dcloudio/vue-cli-plugin-uni/packages/webpack-preprocess-loader??ref--6-oneOf-1-2!../../../../../HBuilderX/plugins/uniapp-cli/node_modules/postcss-loader/src??ref--6-oneOf-1-3!../../../../../HBuilderX/plugins/uniapp-cli/node_modules/@dcloudio/vue-cli-plugin-uni/packages/vue-loader/lib??vue-loader-options!../../../../../HBuilderX/plugins/uniapp-cli/node_modules/@dcloudio/webpack-uni-mp-loader/lib/style.js!./cangkuyuan_packagedetail.vue?vue&type=style&index=0&lang=css& */ 257);
+/* harmony import */ var _HBuilderX_plugins_uniapp_cli_node_modules_mini_css_extract_plugin_dist_loader_js_ref_6_oneOf_1_0_HBuilderX_plugins_uniapp_cli_node_modules_css_loader_dist_cjs_js_ref_6_oneOf_1_1_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_vue_cli_plugin_uni_packages_vue_loader_lib_loaders_stylePostLoader_js_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_vue_cli_plugin_uni_packages_webpack_preprocess_loader_index_js_ref_6_oneOf_1_2_HBuilderX_plugins_uniapp_cli_node_modules_postcss_loader_src_index_js_ref_6_oneOf_1_3_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_vue_cli_plugin_uni_packages_vue_loader_lib_index_js_vue_loader_options_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_webpack_uni_mp_loader_lib_style_js_cangkuyuan_packagedetail_vue_vue_type_style_index_0_lang_css___WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_HBuilderX_plugins_uniapp_cli_node_modules_mini_css_extract_plugin_dist_loader_js_ref_6_oneOf_1_0_HBuilderX_plugins_uniapp_cli_node_modules_css_loader_dist_cjs_js_ref_6_oneOf_1_1_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_vue_cli_plugin_uni_packages_vue_loader_lib_loaders_stylePostLoader_js_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_vue_cli_plugin_uni_packages_webpack_preprocess_loader_index_js_ref_6_oneOf_1_2_HBuilderX_plugins_uniapp_cli_node_modules_postcss_loader_src_index_js_ref_6_oneOf_1_3_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_vue_cli_plugin_uni_packages_vue_loader_lib_index_js_vue_loader_options_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_webpack_uni_mp_loader_lib_style_js_cangkuyuan_packagedetail_vue_vue_type_style_index_0_lang_css___WEBPACK_IMPORTED_MODULE_0__);
+/* harmony reexport (unknown) */ for(var __WEBPACK_IMPORT_KEY__ in _HBuilderX_plugins_uniapp_cli_node_modules_mini_css_extract_plugin_dist_loader_js_ref_6_oneOf_1_0_HBuilderX_plugins_uniapp_cli_node_modules_css_loader_dist_cjs_js_ref_6_oneOf_1_1_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_vue_cli_plugin_uni_packages_vue_loader_lib_loaders_stylePostLoader_js_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_vue_cli_plugin_uni_packages_webpack_preprocess_loader_index_js_ref_6_oneOf_1_2_HBuilderX_plugins_uniapp_cli_node_modules_postcss_loader_src_index_js_ref_6_oneOf_1_3_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_vue_cli_plugin_uni_packages_vue_loader_lib_index_js_vue_loader_options_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_webpack_uni_mp_loader_lib_style_js_cangkuyuan_packagedetail_vue_vue_type_style_index_0_lang_css___WEBPACK_IMPORTED_MODULE_0__) if(["default"].indexOf(__WEBPACK_IMPORT_KEY__) < 0) (function(key) { __webpack_require__.d(__webpack_exports__, key, function() { return _HBuilderX_plugins_uniapp_cli_node_modules_mini_css_extract_plugin_dist_loader_js_ref_6_oneOf_1_0_HBuilderX_plugins_uniapp_cli_node_modules_css_loader_dist_cjs_js_ref_6_oneOf_1_1_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_vue_cli_plugin_uni_packages_vue_loader_lib_loaders_stylePostLoader_js_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_vue_cli_plugin_uni_packages_webpack_preprocess_loader_index_js_ref_6_oneOf_1_2_HBuilderX_plugins_uniapp_cli_node_modules_postcss_loader_src_index_js_ref_6_oneOf_1_3_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_vue_cli_plugin_uni_packages_vue_loader_lib_index_js_vue_loader_options_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_webpack_uni_mp_loader_lib_style_js_cangkuyuan_packagedetail_vue_vue_type_style_index_0_lang_css___WEBPACK_IMPORTED_MODULE_0__[key]; }) }(__WEBPACK_IMPORT_KEY__));
+ /* harmony default export */ __webpack_exports__["default"] = (_HBuilderX_plugins_uniapp_cli_node_modules_mini_css_extract_plugin_dist_loader_js_ref_6_oneOf_1_0_HBuilderX_plugins_uniapp_cli_node_modules_css_loader_dist_cjs_js_ref_6_oneOf_1_1_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_vue_cli_plugin_uni_packages_vue_loader_lib_loaders_stylePostLoader_js_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_vue_cli_plugin_uni_packages_webpack_preprocess_loader_index_js_ref_6_oneOf_1_2_HBuilderX_plugins_uniapp_cli_node_modules_postcss_loader_src_index_js_ref_6_oneOf_1_3_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_vue_cli_plugin_uni_packages_vue_loader_lib_index_js_vue_loader_options_HBuilderX_plugins_uniapp_cli_node_modules_dcloudio_webpack_uni_mp_loader_lib_style_js_cangkuyuan_packagedetail_vue_vue_type_style_index_0_lang_css___WEBPACK_IMPORTED_MODULE_0___default.a); 
+
+/***/ }),
+
+/***/ 257:
+/*!***************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** ./node_modules/mini-css-extract-plugin/dist/loader.js??ref--6-oneOf-1-0!./node_modules/css-loader/dist/cjs.js??ref--6-oneOf-1-1!./node_modules/@dcloudio/vue-cli-plugin-uni/packages/vue-loader/lib/loaders/stylePostLoader.js!./node_modules/@dcloudio/vue-cli-plugin-uni/packages/webpack-preprocess-loader??ref--6-oneOf-1-2!./node_modules/postcss-loader/src??ref--6-oneOf-1-3!./node_modules/@dcloudio/vue-cli-plugin-uni/packages/vue-loader/lib??vue-loader-options!./node_modules/@dcloudio/webpack-uni-mp-loader/lib/style.js!D:/2025profile/main_shopkeeper/pages/cangkuyuans/cangkuyuan_packagedetail/cangkuyuan_packagedetail.vue?vue&type=style&index=0&lang=css& ***!
+  \***************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+/*! no static exports found */
+/***/ (function(module, exports, __webpack_require__) {
+
+// extracted by mini-css-extract-plugin
+    if(false) { var cssReload; }
+  
+
+/***/ })
+
+},[[250,"common/runtime","common/vendor"]]]);
+//# sourceMappingURL=../../../../.sourcemap/mp-weixin/pages/cangkuyuans/cangkuyuan_packagedetail/cangkuyuan_packagedetail.js.map
