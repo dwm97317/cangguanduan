@@ -1,0 +1,11 @@
+unpackage/
+node_modules/
+.hbuilderx/
+.omx/
+.codegraph/
+.DS_Store
+dist/
+build/
+coverage/
+*.log
+main_newjiyun_shop/

@@ -1,8 +1,0 @@
-{
-  "navigationBarTitleText": "数据中心",
-  "enablePullDownRefresh": false,
-  "navigationBarBackgroundColor": "#3375ff",
-  "usingComponents": {
-    "qiun-data-charts": "/uni_modules/qiun-data-charts/components/qiun-data-charts/qiun-data-charts"
-  }
-}

@@ -1,8 +1,0 @@
-{
-  "navigationBarTitleText": "仓管员",
-  "enablePullDownRefresh": false,
-  "navigationBarBackgroundColor": "#3375ff",
-  "usingComponents": {
-    "shinn-x-slide-button": "/uni_modules/shinn-xSlideButton/components/shinn-xSlideButton/shinn-xSlideButton"
-  }
-}
